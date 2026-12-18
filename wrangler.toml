@@ -8,5 +8,5 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "rentlocalmachinery-db"
-database_id = "8c000f97-7c21-4436-9915-bc08ab9559b6"
+database_id = "43203ba0-73de-429a-a6a2-8dde1718127b"
 migrations_dir = "migrations"
